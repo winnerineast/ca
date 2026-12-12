@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "consultant_agent": {
+      "command": "ca",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

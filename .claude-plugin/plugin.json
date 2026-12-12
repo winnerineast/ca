@@ -1,0 +1,16 @@
+{
+  "name": "consultant-agent",
+  "version": "0.2.0",
+  "description": "English-only consulting presentation architect, native OOXML renderer, visual QA auditor, and executive rehearsal engine.",
+  "author": {
+    "name": "Consultant Agent Contributors"
+  },
+  "keywords": [
+    "consulting",
+    "powerpoint",
+    "pptx",
+    "ooxml",
+    "storyline",
+    "speaker-notes"
+  ]
+}

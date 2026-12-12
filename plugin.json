@@ -1,0 +1,12 @@
+{
+  "name": "consultant-agent",
+  "displayName": "Consultant Agent",
+  "version": "0.2.0",
+  "description": "English-only consulting slide architect, native OOXML renderer, visual QA auditor, and executive Q&A rehearsal suite.",
+  "author": "Consultant Agent Contributors",
+  "suggestedPrompts": [
+    "Build a 10-slide board consulting deck from our project materials with full Hard-Stop review and speaker script",
+    "Convert these Markdown notes into an editable MBB-style .pptx presentation with visual diagrams and charts",
+    "Audit and polish this existing .pptx deck for Action Titles, layout overlaps, speaker notes, and executive Q&A"
+  ]
+}
